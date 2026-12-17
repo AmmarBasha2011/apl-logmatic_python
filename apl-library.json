@@ -1,0 +1,20 @@
+{
+  "name": "logmatic_python",
+  "package": "logmatic-python",
+  "version": "1.0.0",
+  "title": "مكتبة logmatic_python للغة APL",
+  "description": "مكتبة logmatic_python للغة APL. كلمات عربية للغة APL تلف حزمة logmatic.",
+  "entry": "logmatic_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "logmatic-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "logmatic_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-logmatic_python"
+}
